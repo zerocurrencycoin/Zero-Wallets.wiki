@@ -90,7 +90,7 @@ Step 7 - Restart the wallet
 Step 8 - Using console navigate to the folder containing the zerod and zero-cli files
 
 Step 9 - Type in the following command and press enter
-   ./zero-cli startalias "<alias>"
+   ./zero-cli startalias "alias"
 
 	<alias> - from part 2 step 6. This command is case sensitive.
 
