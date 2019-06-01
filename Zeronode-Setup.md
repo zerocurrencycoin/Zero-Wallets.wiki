@@ -33,7 +33,7 @@
 
 **Step 2** - Send excatly 10,000 zero to the address created in step 1
 
-	_An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work._
+   * An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work.
 
 **Step 3** - Go to the Zeronodes screen and press the Unused Outputs button, save this to notepad.
 
