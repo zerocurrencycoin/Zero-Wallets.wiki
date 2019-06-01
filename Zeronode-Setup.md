@@ -10,10 +10,9 @@
 
 **Step 1** - Create a VPS with Ubuntu 16.04 or 18.04 on Digital Ocean, Vultr or the VPS provider of your choice.
 
-**Step 2** - log in to your VPS as root using putty (https://www.putty.org) or the access console provided by your VPS provider. 
-         Instructions on how to do this should be provided by the VPS provider.
+**Step 2** - log in to your VPS as root using putty (https://www.putty.org) or the access console provided by your VPS provider. Instructions on how to do this should be provided by the VPS provider.
 
-**Step 3** - Type in the following command and press enter /n
+**Step 3** - Type in the following command and press enter
    > wget https://raw.githubusercontent.com/zerocurrencycoin/Zero-Scripts/master/zeronode_install.sh
 
 **Step 4** - Type in the following command and press enter
@@ -34,7 +33,7 @@
 
 **Step 2** - Send excatly 10,000 zero to the address created in step 1
 
-	_*An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work._
+	_An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work._
 
 **Step 3** - Go to the Zeronodes screen and press the Unused Outputs button, save this to notepad.
 
