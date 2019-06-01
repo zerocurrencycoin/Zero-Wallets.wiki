@@ -45,6 +45,26 @@
 
 > zero-cli getinfo
 
+   * The retuned data should look something like this.
+
+> {
+>   "version": 3000050,
+>   "protocolversion": 170008,
+>   "walletversion": 60000,
+>   "balance": 0.00000000,
+>   "blocks": 597900,
+>   "timeoffset": 0,
+>   "connections": 23,
+>   "proxy": "",
+>   "difficulty": 140683.2294456882,
+>   "testnet": false,
+>   "keypoololdest": 1559321757,
+>   "keypoolsize": 101,
+>   "paytxfee": 0.00000000,
+>   "relayfee": 0.00000100,
+>   "errors": ""
+> }
+
 
 **Step 6** - Go to the Zeronodes screen and click on the line of your Zeronode in the top box, press the start Alias button.
 
