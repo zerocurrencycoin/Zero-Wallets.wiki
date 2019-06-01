@@ -1,7 +1,7 @@
 ## Before you start.
 
 1. Aquire 10K Zero by either mining it or through one of the exchanges listed on our website.
-2. Be aware that starting a Zeronode will lock you2 coins in the wallet until the zeronode is disabled. This can be easily done by deleting the appropriate line from the zeronode.conf file.
+2. Be aware that starting a Zeronode will lock your coins in the wallet until the zeronode is disabled. This can be easily done by deleting the appropriate line from the zeronode.conf file.
 3. Locked coins will not show up your balances. The simple wallet has been updated to account for this, but the swing wallet will currently not display the locked coins on any screen.
 4. Get some coffee, this is going to take a little while.
 
