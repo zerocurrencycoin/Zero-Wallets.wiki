@@ -13,13 +13,13 @@
 **Step 2** - log in to your VPS as root using putty (https://www.putty.org) or the access console provided by your VPS provider. 
          Instructions on how to do this should be provided by the VPS provider.
 
-**Step 3** - Type in the following command and press enter
+**Step 3** - Type in the following command and press enter /n
    wget https://raw.githubusercontent.com/zerocurrencycoin/Zero-Scripts/master/zeronode_install.sh
 
-**Step 4** - Type in the following command and press enter
+**Step 4** - Type in the following command and press enter /n
    chmod u+x zeronode_install.sh
 
-Step 5 - Type in the following command and press enter
+Step 5 - Type in the following command and press enter /n
    ./zeronode_install.sh
 
    * This step will ask several questions. When you reach the Generate Private key step press enter to generate a new key
