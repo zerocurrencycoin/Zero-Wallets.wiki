@@ -7,6 +7,7 @@
 
 
 ## Setup Part 1 - VPS Setup
+### Remote Wallet
 
 **Step 1** - Create a VPS with Ubuntu 16.04 or 18.04 on Digital Ocean, Vultr or the VPS provider of your choice.
 
@@ -37,7 +38,7 @@
 **Step 3** - Go to the Zeronodes screen and press the Unused Outputs button, save this to notepad.
 
 **Step 4** - Press the New ZN button Fill out the form with the data provided in the VPS setup and the output from step 3.
-   * In the IP field only put in the IP, do not inculde the Port. i.e 127.0.0.1, not 127.0.0.1:23801.
+   * In the IP field only put in the IP, do not include the port. i.e 127.0.0.1, not 127.0.0.1:23801.
 
 **Step 5** - Restart the Simple Wallet
 
@@ -45,9 +46,9 @@
 
 > zero-cli getinfo
 
-   * Look for the line labeled blocks and compare the block height to on the our block explorer. http://insight.zerocurrency.io/insight/. If the VPS is in sync proceed to the next step.
+   * Look for the line labeled blocks and compare it to the block height on our block explorer. http://insight.zerocurrency.io/insight/. If the VPS is in sync proceed to the next step.
 
-**Step 7** - Go to the Zeronodes screen and click on the line of your Zeronode in the top box, press the start Alias button.
+**Step 7** - Go to the Zeronodes screen and click on the line of your Zeronode in the top box, press the "Start Alias" button.
 
 
 
@@ -96,7 +97,7 @@
 
 > zero-cli getinfo
 
-   * Look for the line labeled blocks and compare the block height to on the our block explorer. http://insight.zerocurrency.io/insight/. If the VPS is in sync proceed to the next step.
+   * Look for the line labeled blocks and compare it to the block height on our block explorer. http://insight.zerocurrency.io/insight/. If the VPS is in sync proceed to the next step.
 
 **Step 9** - Using console navigate to the folder containing the zerod and zero-cli files
 
