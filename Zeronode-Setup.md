@@ -75,8 +75,8 @@
 ]
 
 **Step 5** - Using your favorite text editor to open the text file zeronode.conf, the default location for this file is listed below.
-*     Linux: ~/.zero
-*     MacOs: ~/Library/"Application Support"/zero/	
+   * Linux: ~/.zero
+   * MacOs: ~/Library/"Application Support"/zero/	
 
 **Step 6** - Update the zeronode.conf file with all of the information collected previously in the following format
 
