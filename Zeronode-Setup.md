@@ -45,46 +45,26 @@
 
 > zero-cli getinfo
 
-   * The retuned data should look something like this.
+   * Look for the line labeled blocks and compare the block height to on the our block explorer. http://insight.zerocurrency.io/insight/. If the VPS is in sync proceed to the next step.
 
-`{`
-  `"version": 3000050,`
-  `"protocolversion": 170008,`
-  `"walletversion": 60000,`
-  `"balance": 0.00000000,`
-  `"blocks": 597900,`
-  `"timeoffset": 0,`
-  `"connections": 23,`
-  `"proxy": "",`
-  `"difficulty": 140683.2294456882,`
-  `"testnet": false,`
-  `"keypoololdest": 1559321757,`
-  `"keypoolsize": 101,`
-  `"paytxfee": 0.00000000,`
-  `"relayfee": 0.00000100,`
-  `"errors": ""`
-`}`
-
-
-
-**Step 6** - Go to the Zeronodes screen and click on the line of your Zeronode in the top box, press the start Alias button.
+**Step 7** - Go to the Zeronodes screen and click on the line of your Zeronode in the top box, press the start Alias button.
 
 
 
 ## Setup Part 2 - Linux/MacOS
 ### Local Wallet
 
-Step 1 - Create a new address using the swing wallet
+**Step 1** - Create a new address using the swing wallet
 
-Step 2 - Send excatly 10,000 zero to the address created in step 1
-	*An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work.
+**Step 2** - Send exactly 10,000 zero to the address created in step 1
+   * An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work.
 
-Step 3 - Using console navigate to the folder containing the zerod and zero-cli files
+**Step 3** - Using console navigate to the folder containing the zerod and zero-cli files
 
-Step 4 - Type in the following command and press enter
-   ./zero-cli getzeronodeoutputs
+**Step 4** - Type in the following command and press enter
+   > ./zero-cli getzeronodeoutputs
 
-   The result will look something like this.
+   * The result will look something like this.
 
 [
   {
@@ -93,11 +73,11 @@ Step 4 - Type in the following command and press enter
   }
 ]
 
-Step 5 - Using your favorite text editor to open the text file zeronode.conf, the default location for this file is listed below.
-   Linux: ~/.zero
-   MacOs: ~/Library/"Application Support"/zero/	
+**Step 5** - Using your favorite text editor to open the text file zeronode.conf, the default location for this file is listed below.
+*     Linux: ~/.zero
+*     MacOs: ~/Library/"Application Support"/zero/	
 
-Step 6 - Update the zeronode.conf file with all of the information collected previously in the following format
+**Step 6** - Update the zeronode.conf file with all of the information collected previously in the following format
 
 	<alias> <IP:Port> <Zeronode Private Key> <Txhash> <outputidx>
 
@@ -110,12 +90,18 @@ Step 6 - Update the zeronode.conf file with all of the information collected pre
 	The final line added should look like this:
 	zn1 127.0.0.1:23801 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84c84f87eaa86e4e56834c92927a07f9e18718810b92e0d0324456a67c 0
 
-Step 7 - Restart the wallet
+**Step 7** - Restart the wallet
 
-Step 8 - Using console navigate to the folder containing the zerod and zero-cli files
+**Step 8** - Check the VPS from part 1 to make sure it has finished syncing the blockchain. Run the following command on the VPS.
 
-Step 9 - Type in the following command and press enter
-   ./zero-cli startalias "alias"
+> zero-cli getinfo
+
+   * Look for the line labeled blocks and compare the block height to on the our block explorer. http://insight.zerocurrency.io/insight/. If the VPS is in sync proceed to the next step.
+
+**Step 9** - Using console navigate to the folder containing the zerod and zero-cli files
+
+**Step 10** - Type in the following command and press enter
+   > ./zero-cli startalias "alias"
 
 	<alias> - from part 2 step 6. This command is case sensitive.
 
