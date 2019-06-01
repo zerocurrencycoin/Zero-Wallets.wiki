@@ -21,8 +21,7 @@
 **Step 5** - Type in the following command and press enter
    > ./zeronode_install.sh
 
-   * This step will ask several questions. When you reach the Generate Private key step press enter to generate a new key
-     which will be used later in Setup part 2. At the end of the script save the IP and Private Key displayed.
+   * This step will ask several questions. When you reach the Generate Private key step press enter to generate a new key which will be used later in Setup part 2. At the end of the script save the IP and Private Key displayed.
 
 
 
@@ -38,9 +37,14 @@
 **Step 3** - Go to the Zeronodes screen and press the Unused Outputs button, save this to notepad.
 
 **Step 4** - Press the New ZN button Fill out the form with the data provided in the VPS setup and the output from step 3.
-	 *In the IP field only put in the IP, do not inculde the Port. i.e 127.0.0.1, not 127.0.0.1:23801.
+   * In the IP field only put in the IP, do not inculde the Port. i.e 127.0.0.1, not 127.0.0.1:23801.
 
 **Step 5** - Restart the Simple Wallet
+
+**Step 6** - Check the VPS from part 1 to make sure it has finished syncing the blockchain. Run the following command on the VPS.
+
+> zero-cli getinfo
+
 
 **Step 6** - Go to the Zeronodes screen and click on the line of your Zeronode in the top box, press the start Alias button.
 
