@@ -31,7 +31,7 @@
 
 **Step 1** - Create a new address using the simple wallet
 
-**Step 2** - Send excatly 10,000 zero to the address created in step 1
+**Step 2** - Send exactly 10,000 zero to the address created in step 1
 
    * An existing address can be used, but you will need a single transaction of exactly 10K. An address with a balance of 10K will not work.
 
