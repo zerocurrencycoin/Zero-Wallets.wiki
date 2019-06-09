@@ -24,6 +24,10 @@
 
    * This step will ask several questions. When you reach the Generate Private key step press enter to generate a new key which will be used later in Setup part 2. At the end of the script save the IP and Private Key displayed.
 
+**Usage Commands For VPS**
+   > zero-cli zeronode status
+   > zero-cli getinfo
+
 
 
 ## Setup Part 2 - Windows
