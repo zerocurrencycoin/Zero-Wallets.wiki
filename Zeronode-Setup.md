@@ -26,6 +26,7 @@
 
 **Usage Commands For VPS**
    > zero-cli zeronode status
+
    > zero-cli getinfo
 
 
