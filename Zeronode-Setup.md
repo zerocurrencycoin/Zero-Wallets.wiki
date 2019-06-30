@@ -29,6 +29,8 @@
 
    > zero-cli getinfo
 
+   > zero-cli zeronode count
+
 
 
 ## Setup Part 2 - Windows
