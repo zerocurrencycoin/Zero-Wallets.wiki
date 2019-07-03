@@ -31,6 +31,8 @@
 
    > zero-cli zeronode count
 
+   > zero-cli zeronode list
+
 
 
 ## Setup Part 2 - Windows
