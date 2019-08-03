@@ -9,7 +9,7 @@
 ## Setup Part 1 - VPS Setup
 ### Remote Wallet
 
-**Step 1** - Create a VPS with Ubuntu 16.04 or 18.04 on Digital Ocean, Vultr or the VPS provider of your choice.
+**Step 1** - Create a VPS with Ubuntu 16.04 or 18.04 on Digital Ocean, Vultr or the VPS provider of your choice. (Digital Ocean Free $50 - https://m.do.co/c/6145b6c5575d)
 
 **Step 2** - log in to your VPS as root using putty (https://www.putty.org) or the access console provided by your VPS provider. Instructions on how to do this should be provided by the VPS provider.
 
